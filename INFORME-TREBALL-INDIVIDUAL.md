@@ -5,7 +5,7 @@ Aquest és l'informe del treball individual. Com he partit de la pràctica anter
 ### 1. Mode: Partida Ràpida
 El mode principal ja programat, en aquest pots escollir les opcions i jugar com vulguis. Amb l'estructura general modificada perquè abans de jugar al mode et surtin unes opcions per aquella partida. Game.js està implementat en phaser.io. No sé si memory.js també hauria d'estar-ho i com, però com està ara està adaptat perquè game.js estigui en phaser.io i tot encaixa bé.
 ### 2. Mode: Repte de Memòria
-En aquest mode hi ha diferents nivells i la dificultat va augmentant progressivament fins a arribar a l'últim nivell.
+En aquest mode hi ha diferents nivells i la dificultat va augmentant progressivament fins a arribar a l'últim nivell. He afegit les opcions principats que defineixen la dificultat inicial d'aquest mode. D'aquesta manera pots aconseguir més punts al leaderboard. També he afegit més recompensa en superar nivells per ajudar a poder completar el mode sense perdre tan sovint.
 # iii. Descripció de les parts més rellevants de la implementació
 He canviat l'estructura del joc perquè després de jugar puguis escollir el mode de joc, he hagut de duplicar fitxers i adaptar-los a les noves funcions i crec que la part més important de la implementació ha sigut dissenyar el segon mode de joc, que potser ha sigut la part on he invertit més temps perquè funciones correctament. Passar els jocs a phaser.io crec que ho he fet bé tot i que no estic segur, ja que només he modificat els arxius game i gameA (i he adaptat memory.js i memoryAdventure.js).
 # iv. Conclusions i problemes trobats 
