@@ -1,11 +1,14 @@
 # i. Introducció
+Aquest és l'informe del treball individual. Com he partit de la pràctica anterior crec que el meu codi tenia unes quantes falles de base que he anat arrossegant i han complicat la tasca, però finalment crec que he aconseguit el demanat.
 # ii. Descripció del disseny del joc
 * ## Dos modes de joc
 ### 1. Mode: Partida Ràpida
-El mode principal ja programat, en aquest pots escollir les opcions i jugar com vulguis.
+El mode principal ja programat, en aquest pots escollir les opcions i jugar com vulguis. Amb l'estructura general modificada perquè abans de jugar al mode et surtin unes opcions per aquella partida. Game.js està implementat en phaser.io. No sé si memory.js també hauria d'estar-ho i com, però com està ara està adaptat perquè game.js estigui en phaser.io i tot encaixa bé.
 ### 2. Mode: Repte de Memòria
 En aquest mode hi ha diferents nivells i la dificultat va augmentant progressivament fins a arribar a l'últim nivell.
 # iii. Descripció de les parts més rellevants de la implementació
-He canviat l'estructura del joc perquè després de jugar puguis escollir el mode de joc, he hagut de duplicar fitxers i adaptar-los a les noves funcions i crec que la part més important de la implementació ha sigut dissenyar el segon mode de joc, que potser ha sigut la part on he invertit més temps perquè funciones correctament.
+He canviat l'estructura del joc perquè després de jugar puguis escollir el mode de joc, he hagut de duplicar fitxers i adaptar-los a les noves funcions i crec que la part més important de la implementació ha sigut dissenyar el segon mode de joc, que potser ha sigut la part on he invertit més temps perquè funciones correctament. Passar els jocs a phaser.io crec que ho he fet bé tot i que no estic segur, ja que només he modificat els arxius game i gameA (i he adaptat memory.js i memoryAdventure.js).
 # iv. Conclusions i problemes trobats 
-En general, he tingut problemes amb el guardat.
+He pogut fer el mode 2 i diferenciar-lo de l'1 sense problemes mentre treballava en js. Modificant i duplicant fitxers he aconseguit l'estructura desitjada amb les opcions per cada mode. No he fet el guardat com es demanava, ja que no he sabut com fer la llista de partides ni he volgut tocar massa el guardat, ja que anteriorment havia tingut molts problemes. En general, he tingut problemes amb el guardat. Sobretot el de guardat al servidor. 
+En implementar el joc a phaser.io he solucionat alguns problemes del guardat de partides al local. He tingut problemes també a l'hora de modificar el mode 2 en phaser.io. Resulta que el problema principal era causat per les opcions que són les opcions de l'inici on pots escollir la dificultat amb la qual comences el repte de memòria. 
+Com a conclusió, puc dir que tenir el joc en phaser.io ha facilitat algunes coses, però m'ha complicat algunes altres. Com he dit crec que havia arrossegat algun error de base de la pràctica anterior i puc dir que ha sigut per un problema; no vaig fer servir mai el fitxer 04Guardem_Partida, suposava que havia de passar-ho de la presentació directament i vaig estar molt de temps intentant avançar per on no tocava. Crec que sense aquesta barrera imposada per mi mateix hagués  aconseguit bastant més i no hagués anat tan just de temps com m'hi veig ara. 
